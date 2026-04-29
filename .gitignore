@@ -1,0 +1,36 @@
+# Secrets - NUNCA versionar
+.env
+.env.local
+.env.*.local
+*.token
+*secret*
+*.key
+*.pem
+
+# OpenClaw runtime data (vive en ~/.openclaw, no aqui, pero por si acaso)
+auth-profiles/
+.openclaw/
+.openclaw-*/
+
+# Node
+node_modules/
+npm-debug.log*
+.pnp.*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+.claude/
+*.swp
+*~
+
+# Logs y temporales
+*.log
+logs/
+tmp/
+.cache/
